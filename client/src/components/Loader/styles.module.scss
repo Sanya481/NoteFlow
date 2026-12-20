@@ -1,0 +1,60 @@
+.loader {
+  display: flex;
+  justify-content: space-between;
+  width: 46px;
+  height: 8px;
+}
+
+.loaderItem {
+  width: 8px;
+  height: 8px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  position: relative;
+  bottom: 0;
+}
+
+@keyframes first {
+  0%,
+  33.3%,
+  100% {
+    transform: translateY(0);
+  }
+  66.6% {
+    transform: translateY(4px);
+  }
+}
+
+@keyframes second {
+  0%,
+  100% {
+    transform: translateY(4px);
+  }
+  33.3%,
+  66.6% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes third {
+  0%,
+  66.6%,
+  100% {
+    transform: translateY(0);
+  }
+  33.3% {
+    transform: translateY(4px);
+  }
+}
+
+.loaderItem:nth-of-type(even) {
+  animation: second 1.05s linear infinite;
+}
+
+.loaderItem:nth-of-type(odd) {
+  animation: third 1.05s linear infinite;
+}
+
+.loaderItem:first-child {
+  animation: first 1.05s linear infinite;
+}

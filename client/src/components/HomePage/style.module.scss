@@ -1,0 +1,14 @@
+.homePage {
+  display: flex;
+  gap: 2rem;
+  min-height: 100vh;
+  background: $white;
+}
+
+.content {
+  flex: 1;
+  margin: 2rem;
+  background: #f5f5f5;
+  border-radius: 6rem;
+  padding: 3rem;
+}

@@ -1,0 +1,60 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  transition:
+    opacity 0.3s,
+    transform 0.3s;
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+
+  &.isOpen {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+}
+
+.content {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  width: 90%;
+  max-width: 50rem;
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #008f26;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 0 9px 0 9px;
+  color: #fff;
+  transition: background-color 0.3s ease;
+  padding: 1px 6px;
+
+  &:hover,
+  &:focus-visible {
+    background: #035319;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+
+  &:active {
+    background: #08a033;
+  }
+}

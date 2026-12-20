@@ -1,0 +1,14 @@
+packages:
+  - 'client'
+  - 'server'
+
+allowBuilds:
+  "@parcel/watcher": false
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - react-router-dom@7.18.8
+  - react-router@7.18.8
+  - sass@2.1.0
+
+storeDir: D:/Programs/.pnpm-store
