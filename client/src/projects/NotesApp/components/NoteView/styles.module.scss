@@ -15,7 +15,7 @@ $yellow: #fff9c4;
   overflow: hidden;
 }
 
-.note-view__actions {
+.noteViewActions {
   position: absolute;
   bottom: 20px;
   right: 20px;
@@ -51,11 +51,11 @@ $yellow: #fff9c4;
       height: 18px;
       transition: all 0.3s ease;
 
-      &.edit-icon {
+      &.editIcon {
         stroke: #4a5568;
       }
 
-      &.trash-icon {
+      &.trashIcon {
         stroke: #e53e3e;
       }
     }
@@ -64,11 +64,11 @@ $yellow: #fff9c4;
       transform: translateY(-3px) scale(1.1);
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 
-      .edit-icon {
+      .editIcon {
         stroke: #2d3748;
       }
 
-      .trash-icon {
+      .trashIcon {
         stroke: #c53030;
       }
     }
@@ -79,7 +79,7 @@ $yellow: #fff9c4;
   }
 }
 
-.note-view {
+.noteView {
   position: relative;
   height: 100%;
   min-height: 280px;
@@ -123,14 +123,14 @@ $yellow: #fff9c4;
     transform: translateY(-6px) rotate(0.5deg);
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
 
-    .note-view__actions button {
+    .noteViewActions button {
       opacity: 1;
       transform: translateY(0) scale(1);
     }
   }
 }
 
-.note-view__title {
+.noteViewTitle {
   font-size: 1.9rem;
   font-weight: 700;
   color: #2d3748;
@@ -153,13 +153,13 @@ $yellow: #fff9c4;
     transition: width 0.4s ease;
   }
 
-  .note-view:hover &::after {
+  .noteView:hover &::after {
     width: 100px;
     opacity: 0.2;
   }
 }
 
-.note-view__datetime {
+.noteViewDatetime {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -173,13 +173,13 @@ $yellow: #fff9c4;
     transition: all 0.3s ease;
   }
 
-  .note-view:hover & svg {
+  .noteView:hover & svg {
     opacity: 0.9;
     transform: rotate(-5deg);
   }
 }
 
-.note-view__text {
+.noteViewText {
   font-size: 1.15rem;
   line-height: 1.75;
   color: #4a5568;
@@ -202,7 +202,7 @@ $yellow: #fff9c4;
   }
 }
 
-.note-view__tags {
+.noteViewTags {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -236,7 +236,7 @@ $yellow: #fff9c4;
   }
 }
 
-.note-view__corner-effect {
+.noteViewCornerEffect {
   position: absolute;
   top: 0;
   right: 0;
@@ -248,6 +248,6 @@ $yellow: #fff9c4;
   transition: all 0.3s ease;
 }
 
-.note-view:hover .note-view__corner-effect {
+.noteView:hover .noteViewCornerEffect {
   border-width: 0 50px 50px 0;
 }

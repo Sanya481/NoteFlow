@@ -1,5 +1,8 @@
-.logoutButton {
-  position: fixed;
-  right: 4px;
-  top: 16px;
+.logoutBtnWrapper {
+  display: flex;
+  justify-content: center;
+
+  & > button {
+    width: 100%;
+  }
 }

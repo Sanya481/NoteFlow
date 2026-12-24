@@ -28,8 +28,8 @@ export const LogoutButton = () => {
   };
 
   return (
-    <div className={styles.logoutButton}>
-      <Button kind="secondary" onClick={handleLogout}>
+    <div className={styles.logoutBtnWrapper}>
+      <Button type="button" kind="secondary" onClick={handleLogout}>
         Выйти
       </Button>
     </div>

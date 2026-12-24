@@ -1,21 +1,19 @@
-// import { Provider } from 'react-redux'
-// import { store } from './redux/store'
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
-import { ToastsContainer } from '@/components/ToastsContainer'
-import { AuthForm } from '../components/AuthForm'
-import { HomePage } from '../components/HomePage'
-import { Loader } from '../components/Loader'
-import Welcome from '../components/Welcome/Welcome'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { ToastsContainer } from '@/components/ToastsContainer';
+import { AuthForm } from '../components/AuthForm';
+import { HomePage } from '../components/HomePage';
+import { Loader } from '../components/Loader';
+import Welcome from '../components/Welcome/Welcome';
 // import { useQuery } from '@tanstack/react-query'
 // import { fetchMe } from './api/User'
-import useUser from '../hooks/useUser'
-import NotesApp from '../projects/NotesApp'
-import styles from './styles.module.scss'
+import useUser from '../hooks/useUser';
+import NotesApp from '../projects/NotesApp';
+import styles from './styles.module.scss';
 
 const App = () => {
   // console.log('🔍 App component rendered')
 
-  const { user, isLoading } = useUser()
+  const { user, isLoading } = useUser();
 
   // const { data: user, isLoading } = useQuery({
   //   queryKey: ['users', 'me'], // Уникальный ключ для кэширования
@@ -37,7 +35,12 @@ const App = () => {
   // console.log('🔍 App render - user:', user, 'isLoading:', isLoading)
 
   // Ждем завершения запроса
-  if (isLoading) return <Loader />
+  if (isLoading)
+    return (
+      <div className={styles.loaderWrapper}>
+        <Loader />
+      </div>
+    );
 
   return (
     <BrowserRouter>
@@ -62,10 +65,10 @@ const App = () => {
       </div>
       <ToastsContainer />
     </BrowserRouter>
-  )
-}
+  );
+};
 
-export default App
+export default App;
 
 /*
 🎯 Что такое queryKey и зачем он нужен?
