@@ -10,19 +10,27 @@
   <img alt="Zod" src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
   <img alt="Express" src="https://img.shields.io/badge/Express-CC0000?style=for-the-badge&logo=express&logoColor=white" />
-  <img alt="pnpm" src="https://img.shields.io/badge/pnpm-workspace-F69220?style=for-the-badge&logo=pnpm&logoColor=white" />
   <img alt="Biome" src="https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white" />
 
   <p><strong>🚀 Быстрый старт · 💪 Строгая типизация · 🔐 Безопасная авторизация</strong></p>
 </div>
 
+> 🚀 Выполнено в рамках курса **«React.js»**  
+> ✨ Профессия «Веб-разработчик на PHP 3.0» от Skillbox
+
 ---
+
+## 📸 Скриншоты
+
+### Авторизация и регистрация
+![Экран авторизации NoteFlow](./client/public/assets/images/auth-screen.webp)
+
+### Работа с заметками
+![Список заметок NoteFlow](./client/public/assets/images/notes-dashboard.webp)
 
 ## 📖 Описание проекта
 
 **NoteFlow** — полнофункциональное Fullstack-приложение для управления заметками. Проект демонстрирует взаимодействие React-клиента с Express-сервером, работу с состоянием запросов и строгую валидацию данных.
-
-🎓 Учебный проект в рамках курса Skillbox «Профессия Веб-разработчик на PHP 3.0».
 
 ### 🎯 Ключевые возможности
 

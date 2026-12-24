@@ -1,10 +1,11 @@
+import type { Note } from '@api/Notes';
 import { CalendarIcon } from '@icons/CalendarIcon';
 import { TrashIcon } from '@icons/TrashIcon';
+import clsx from 'clsx';
 import type { FC } from 'react';
-// import { EditIcon } from '@icons/EditIcon'
-import './styles.module.scss';
-import type { Note } from '@api/Notes';
 import { Loader } from '@/components/Loader';
+// import { EditIcon } from '@icons/EditIcon'
+import styles from './styles.module.scss';
 
 const formatDate = (timestamp: number): string => {
   // (число миллисекунд с 1970)
@@ -34,15 +35,15 @@ export const NoteView: FC<NoteViewProps> = (props) => {
   const { note, isDeleting, onDelete } = props;
 
   return (
-    <div className="note-view">
-      <div className="note-view__head">
-        <div className="note-view__meta">
-          <p className="note-view__datetime">
+    <div className={styles.noteView}>
+      <div className={styles.noteViewHead}>
+        <div className={styles.noteViewMeta}>
+          <p className={styles.noteViewDatetime}>
             <CalendarIcon size={14} />
             {formatDate(note.createdAt)}
           </p>
 
-          <div className="note-view__actions">
+          <div className={styles.noteViewActions}>
             {/* <button
               onClick={(e) => {
                 e.stopPropagation()
@@ -66,16 +67,19 @@ export const NoteView: FC<NoteViewProps> = (props) => {
               {isDeleting ? (
                 <Loader />
               ) : (
-                <TrashIcon className="icon trash-icon" aria-hidden="true" />
+                <TrashIcon
+                  className={clsx(styles.icon, styles.trashIcon)}
+                  aria-hidden="true"
+                />
               )}
             </button>
           </div>
         </div>
 
-        <h3 className="note-view__title">{note.title}</h3>
+        <h3 className={styles.noteViewTitle}>{note.title}</h3>
       </div>
 
-      <p className="note-view__text">{note.text}</p>
+      <p className={styles.noteViewText}>{note.text}</p>
     </div>
   );
 };
